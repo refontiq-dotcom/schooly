@@ -1,7 +1,11 @@
 # SCHOOLY - SaaS de Gestion Scolaire Multi-établissements
 
 
-🌐 **Portfolio professionnel : [https://portfolio.refontiq.com](https://portfolio.refontiq.com)**
+
+🌐 **Site du projet : [https://schooly.refontiq.com/](https://schooly.refontiq.com/)**
+💻 **Dépôt GitHub : [https://github.com/refontiq-dotcom/schooly](https://github.com/refontiq-dotcom/schooly)**
+👤 **Portfolio : [https://portfolio.refontiq.com](https://portfolio.refontiq.com)**
+
 Ce fichier sert de point d'entrée pour tout développeur ou agent IA rejoignant le projet. Il définit l'architecture, la stack technique et la marche à suivre. **Si vous êtes un agent IA reprenant ce projet, lisez attentivement ce fichier avant de proposer des modifications.**
 
 ## 1. Contexte du projet
