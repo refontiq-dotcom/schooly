@@ -2,6 +2,7 @@
   "name": "schooly",
   "version": "0.2.0",
   "private": true,
+  "license": "UNLICENSED",
   "description": "Schooly — SaaS de gestion scolaire multi-établissements (Côte d'Ivoire / Afrique de l'Ouest). Refontiq.",
   "workspaces": [
     "apps/schooly",
